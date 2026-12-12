@@ -52,3 +52,8 @@ Participación en Clase Roberto Saavedra
 ### Requisitos
 - Un navegador moderno (Chrome, Firefox, Edge o Brave)
 - Git (opcional, para clonar el repositorio)
+
+### Pasos
+1. Clona el repositorio: `git clone https://github.com/Bsalejo22/asteroids-game.git`
+2. Abre la carpeta del proyecto.
+3. Abre `index.html` en el navegador para jugar.
