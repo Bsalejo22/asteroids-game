@@ -46,3 +46,20 @@ Participación en Clase Roberto Saavedra
 - 3 vidas con invencibilidad temporal al reaparecer (parpadeo)
 - Asteroides se parten en fragmentos más pequeños al ser destruidos
 - Partículas de explosión al destruir asteroides
+
+## Instalación
+
+### Requisitos
+- Un navegador moderno (Chrome, Firefox, Edge o Brave)
+- Git (opcional, para clonar el repositorio)
+
+### Pasos
+1. Clona el repositorio: `git clone https://github.com/Bsalejo22/asteroids-game.git`
+2. Abre la carpeta del proyecto.
+3. Abre `index.html` en el navegador para jugar.
+
+## Controles
+- Flecha izquierda: rotar la nave a la izquierda
+- Flecha derecha: rotar la nave a la derecha
+- Flecha arriba: acelerar
+- Barra espaciadora: disparar y reiniciar la partida
