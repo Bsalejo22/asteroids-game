@@ -57,3 +57,8 @@ Participación en Clase Roberto Saavedra
 1. Clona el repositorio: `git clone https://github.com/Bsalejo22/asteroids-game.git`
 2. Abre la carpeta del proyecto.
 3. Abre `index.html` en el navegador para jugar.
+
+## Controles
+- Flecha izquierda: rotar la nave a la izquierda
+- Flecha derecha: rotar la nave a la derecha
+- Flecha arriba: acelerar
