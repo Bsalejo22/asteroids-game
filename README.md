@@ -62,3 +62,4 @@ Participación en Clase Roberto Saavedra
 - Flecha izquierda: rotar la nave a la izquierda
 - Flecha derecha: rotar la nave a la derecha
 - Flecha arriba: acelerar
+- Barra espaciadora: disparar y reiniciar la partida
