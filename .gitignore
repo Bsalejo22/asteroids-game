@@ -7,3 +7,9 @@ Thumbs.db
 .idea/
 *.log
 *.tmp
+
+# Editores y temporales
+.vscode/
+.idea/
+*.log
+*.tmp
