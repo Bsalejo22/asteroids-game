@@ -46,3 +46,9 @@ Participación en Clase Roberto Saavedra
 - 3 vidas con invencibilidad temporal al reaparecer (parpadeo)
 - Asteroides se parten en fragmentos más pequeños al ser destruidos
 - Partículas de explosión al destruir asteroides
+
+## Instalación
+
+### Requisitos
+- Un navegador moderno (Chrome, Firefox, Edge o Brave)
+- Git (opcional, para clonar el repositorio)
