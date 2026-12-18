@@ -46,3 +46,13 @@ jobs:
           find Yanez-Mario -type f -name "*.md" | sort
           echo "Total carpetas: $(find Yanez-Mario -mindepth 1 -type d | wc -l)"
           echo "Total archivos .md: $(find Yanez-Mario -type f -name '*.md' | wc -l)"
+
+  despliegue:
+    name: "4. Despliegue simulado"
+    runs-on: ubuntu-latest
+    needs: [informacion, sistema, informe]
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v4
+      - name: Ejecutar script de despliegue
+        run: bash scripts/index.sh Yanez-Mario
