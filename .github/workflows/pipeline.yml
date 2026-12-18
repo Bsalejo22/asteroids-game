@@ -31,3 +31,18 @@ jobs:
           echo "Arquitectura:   $(uname -m)"
           echo "Hostname:       $(hostname)"
           echo "Directorio:     $(pwd)"
+
+  informe:
+    name: "3. Informe"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v4
+      - name: Recorrer carpeta personal
+        run: |
+          echo "=== Carpetas ==="
+          find Yanez-Mario -mindepth 1 -type d | sort
+          echo "=== Archivos Markdown ==="
+          find Yanez-Mario -type f -name "*.md" | sort
+          echo "Total carpetas: $(find Yanez-Mario -mindepth 1 -type d | wc -l)"
+          echo "Total archivos .md: $(find Yanez-Mario -type f -name '*.md' | wc -l)"
